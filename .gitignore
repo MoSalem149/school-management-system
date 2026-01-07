@@ -1,0 +1,10 @@
+.env
+# Build artifacts
+*.jar
+*.class
+bin/
+target/
+
+# IDE
+.vscode/
+.idea/
